@@ -1,91 +1,130 @@
+ <div align="center">
+
+<img src="https://img.icons8.com/3d-fluency/100/artificial-intelligence.png" width="90"/>
+
+# ALEX RANYSSON
+
+### `ANALISTA DE TI | INTELIGÊNCIA ARTIFICIAL | TECNOLOGIA`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+universo+digital;Analista+de+TI+%7C+Entusiasta+de+Tecnologia;Explorando+a+Intelig%C3%AAncia+Artificial;Tecnologia+%26+Inova%C3%A7%C3%A3o;Aprender+%7C+Criar+%7C+Evoluir" />
+
+[![Visualizações do Perfil](https://komarev.com/ghpvc/?username=SEU_USUARIO&color=8A2BE2&style=flat-square&label=VISUALIZAÇÕES+DO+PERFIL)](https://github.com/SEU_USUARIO)
+
+</div>
+
+---
+
+## 🧬 `01. SOBRE MIM`
+
+<img align="right" src="https://img.icons8.com/3d-fluency/100/robot-2.png" width="115"/>
+
+Olá! Sou **Alex Ranysson**, profissional de Tecnologia da Informação, apaixonado por inovação, inteligência artificial, desenvolvimento e soluções digitais.
+
+- 💻 Analista de Tecnologia da Informação.
+- 🏢 Experiência com ERP TOTVS Protheus.
+- 🎓 Graduando em Sistemas de Informação.
+- 🧠 Interessado em Inteligência Artificial.
+- ⚙️ Suporte técnico e gestão de sistemas.
+- 🚀 Aprendizado contínuo e inovação tecnológica.
+
+Meu propósito é conectar tecnologia, conhecimento e criatividade para desenvolver soluções inteligentes, eficientes e capazes de transformar desafios em oportunidades.
+
+<br clear="right"/>
+
+---
+
+## ⚡ `02. TECNOLOGIAS E FERRAMENTAS`
+
+### 💻 Linguagens de Programação
+
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Alex Soares — Analista de Tecnologia da Informação | Suporte Técnico | Automação | Transformação Digital |" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=dark"/>
+
+</div>
+
+### 🗄️ Banco de Dados
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite&theme=dark"/>
+
+<img src="https://img.icons8.com/3d-fluency/50/database.png" width="42"/>
+
+</div>
+
+### 🤖 Inteligência Artificial
+
+<div align="center">
+
+<img src="https://img.icons8.com/3d-fluency/50/artificial-intelligence.png" width="48"/>
+<img src="https://img.icons8.com/3d-fluency/50/brain.png" width="48"/>
+<img src="https://img.icons8.com/3d-fluency/50/processor.png" width="48"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/alex-soares-a0412a1a5/"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
-<a href="https://github.com/TP-Int-Alex/TP-Int-Alex/raw/main/Currículo Alex 2026.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-a78bfa?style=for-the-badge&logo=readdotcv&logoColor=0a0b10" alt="Baixar currículo em PDF" /></a>
-<a href="https://github.com/TP-Int-Alex"><img src="https://img.shields.io/badge/KRILL%20RADAR-11131b?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Projeto Alex Soares" /></a>
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Aprendizado de Máquina](https://img.shields.io/badge/Aprendizado%20de%20M%C3%A1quina-8A2BE2?style=flat-square)
 
 </div>
 
-## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
-
-<p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico e atuação voltada à inovação, automação de processos e transformação digital.Tenho interesse em infraestrutura de TI, desenvolvimento de soluções tecnológicas, otimização de processos e novas tecnologias.Meu objetivo é utilizar a tecnologia para resolver problemas reais, melhorar processos e contribuir para o crescimento dos negócios." />
-</p>
-
-## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
-
-<p align="center">
-  <a href="https://github.com/dutrapedro06/krilltech"><img src="profile/project-krill.svg" width="49%" alt="Krill Radar" /></a>
-  <a href="https://github.com/dutrapedro06/LegixTech"><img src="profile/project-legix.svg" width="49%" alt="LegixTech" /></a>
-  <a href="https://github.com/dutrapedro06/Machine-Learning"><img src="profile/project-ml.svg" width="49%" alt="Machine Learning" /></a>
-  <a href="https://github.com/dutrapedro06/HackatonCobol"><img src="profile/project-cobol.svg" width="49%" alt="Hackathon COBOL" /></a>
-  <a href="https://github.com/dutrapedro06/Compiladores"><img src="profile/project-compiladores.svg" width="49%" alt="Compiladores" /></a>
-  <a href="https://github.com/dutrapedro06/TAA"><img src="profile/project-taa.svg" width="49%" alt="TAA" /></a>
-</p>
-
-## <img src="profile/title-building.svg" width="880" alt="04 / Em construção" />
-
-<p align="center">
-  <img src="profile/project-bolacheia.svg" width="49%" alt="Bola Cheia: agendamento de quadras society" />
-  <img src="profile/project-financas.svg" width="49%" alt="Gestão Financeira" />
-  <img src="profile/project-receitas.svg" width="49%" alt="Receitas" />
-  <img src="profile/project-akto.svg" width="49%" alt="Akto" />
-</p>
-
-<p align="center"><sub>🔒 Repositórios privados enquanto estão em desenvolvimento.</sub></p>
-
-## <img src="profile/title-stack.svg" width="880" alt="05 / Tecnologias" />
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,js,c,cpp,java,react,nodejs,fastapi,flask,htmx,postgres,supabase,sqlite,sklearn,docker,git,github,githubactions,linux,vercel,cloudflare,vscode,figma&theme=dark&perline=12" alt="TypeScript, Python, JavaScript, C, C++, Java, React Native, Node.js, FastAPI, Flask, HTMX, PostgreSQL, Supabase, SQLite, scikit-learn, Docker, Git, GitHub, GitHub Actions, Linux, Vercel, Cloudflare, VS Code e Figma" />
-</p>
-
-◆ **LINGUAGENS**<br>
-<kbd>TypeScript</kbd> <kbd>Python</kbd> <kbd>JavaScript</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>Java</kbd> <kbd>COBOL</kbd> <kbd>SQL</kbd>
-
-◆ **MOBILE E WEB**<br>
-<kbd>React Native</kbd> <kbd>Expo</kbd> <kbd>HTMX</kbd> <kbd>Tailwind</kbd> <kbd>PWA</kbd>
-
-◆ **BACKEND E BANCO DE DADOS**<br>
-<kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>Hono</kbd> <kbd>SQLAlchemy</kbd> <kbd>PostgreSQL</kbd> <kbd>Supabase</kbd> <kbd>Cloudflare Workers</kbd>
-
-◆ **DADOS E IA**<br>
-<kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>scikit-learn</kbd> <kbd>XGBoost</kbd> <kbd>Jupyter</kbd> <kbd>Power BI</kbd> <kbd>Excel</kbd> <kbd>ETL</kbd>
-
-◆ **FERRAMENTAS**<br>
-<kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>WSL</kbd> <kbd>Playwright</kbd> <kbd>Vercel</kbd>
-
-## <img src="profile/title-stats.svg" width="880" alt="06 / Atividade" />
-
-<p align="center">
-  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub, incluindo repositórios privados" />
-</p>
-<p align="center">
-  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
-</p>
-<p align="center">
-  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
-</p>
-<p align="center">
-  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D: a altura de cada dia mostra quantas contribuições houve" />
-</p>
-
-## <img src="profile/title-contact.svg" width="880" alt="07 / Contato" />
+### 🛠️ Ferramentas e Infraestrutura
 
 <div align="center">
 
-<p><em>Aberto a estágios, projetos e boas conversas sobre tecnologia.</em></p>
-
-<a href="https://www.linkedin.com/in/alex-soares-a0412a1a5/">LinkedIn</a> ·
-<a href="https://github.com/dutrapedro06/dutrapedro06/raw/main/Currículo Alex 2026.pdf">Currículo (PDF)</a> ·
-<a href="https://github.com/TP-Int-Alex">Repositórios</a>
-
-<br/><br/>
-
-<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows,docker&theme=dark"/>
 
 </div>
+
+### 🏢 Sistemas Empresariais
+
+<div align="center">
+
+![TOTVS Protheus](https://img.shields.io/badge/TOTVS%20Protheus-00AEEF?style=for-the-badge)
+![Suporte de TI](https://img.shields.io/badge/Suporte%20de%20TI-24292e?style=for-the-badge)
+![Sistemas ERP](https://img.shields.io/badge/Sistemas%20ERP-6A0DAD?style=for-the-badge)
+
+</div>
+
+---
+
+## 🧠 `03. ÁREAS DE INTERESSE`
+
+<div align="center">
+
+| ÍCONE | TECNOLOGIA | FOCO |
+|:---:|:---|:---|
+| <img src="https://img.icons8.com/3d-fluency/40/artificial-intelligence.png" width="35"/> | Inteligência Artificial | IA Generativa |
+| <img src="https://img.icons8.com/3d-fluency/40/code.png" width="35"/> | Programação | Desenvolvimento |
+| <img src="https://img.icons8.com/3d-fluency/40/database.png" width="35"/> | Banco de Dados | SQL e Dados |
+| <img src="https://img.icons8.com/3d-fluency/40/cloud.png" width="35"/> | Computação em Nuvem | Infraestrutura |
+| <img src="https://img.icons8.com/3d-fluency/40/robot-2.png" width="35"/> | Automação | Processos Inteligentes |
+
+</div>
+
+---
+
+## 📚 `04. ATUALMENTE ESTUDANDO`
+
+- [ ] Inteligência Artificial e IA Generativa.
+- [ ] Python aplicado à automação.
+- [ ] Desenvolvimento de aplicações.
+- [ ] Banco de Dados e SQL.
+- [ ] Integração de APIs.
+- [ ] Aprendizado de Máquina.
+- [ ] Computação em Nuvem.
+
+---
+
+## 📊 `05. ESTATÍSTICAS DO GITHUB`
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true"/>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=midnight-purple&hide_border=true"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?
