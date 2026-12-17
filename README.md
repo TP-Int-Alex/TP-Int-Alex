@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Pedro Dutra — Ciência da Computação no IDP e Dev de Software no SENAI" />
+<img src="profile/header.svg" width="100%" alt="Alex Soares — Sistemas da Informação - Fametro" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/pedro-pereira-dutra-0a2369322/"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
-<a href="https://github.com/dutrapedro06/dutrapedro06/raw/main/Currículo Alex 2026.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-a78bfa?style=for-the-badge&logo=readdotcv&logoColor=0a0b10" alt="Baixar currículo em PDF" /></a>
-<a href="https://github.com/dutrapedro06/krilltech"><img src="https://img.shields.io/badge/KRILL%20RADAR-11131b?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Projeto Krill Radar" /></a>
+<a href="https://www.linkedin.com/in/alex-soares-a0412a1a5/"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
+<a href="https://github.com/TP-Int-Alex/TP-Int-Alex/raw/main/Currículo Alex 2026.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-a78bfa?style=for-the-badge&logo=readdotcv&logoColor=0a0b10" alt="Baixar currículo em PDF" /></a>
+<a href="https://github.com/TP-Int-Alex"><img src="https://img.shields.io/badge/KRILL%20RADAR-11131b?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Projeto Alex Soares" /></a>
 
 </div>
 
