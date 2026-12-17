@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Alex Soares — Sistemas da Informação - Fametro" />
+<img src="profile/header.svg" width="100%" alt="Alex Soares — Analista de Tecnologia da Informação | Suporte Técnico | Automação | Transformação Digital" />
 
 <br/>
 
@@ -13,13 +13,7 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Estudante do 6º semestre de Ciência da Computação no IDP e estagiário em Desenvolvimento de Software no SENAI. Constrói produtos de ponta a ponta, do app à API e aos dados." />
-</p>
-
-## <img src="profile/title-wins.svg" width="880" alt="02 / Conquistas" />
-
-<p align="center">
-  <img src="profile/achievements.svg" width="880" alt="1º lugar Melhor Pitch e Projeto (IDP, 2024), 2º lugar no Hackathon PMI-DF 2026 e Hackathon COBOL da Stefanini" />
+  <img src="profile/about-card.svg" width="880" alt="Sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico e atuação voltada à inovação, automação de processos e transformação digital.Tenho interesse em infraestrutura de TI, desenvolvimento de soluções tecnológicas, otimização de processos e novas tecnologias.Meu objetivo é utilizar a tecnologia para resolver problemas reais, melhorar processos e contribuir para o crescimento dos negócios." />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
