@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Alex Soares — Analista de Tecnologia da Informação | Suporte Técnico | Automação | Transformação Digital" />
+<img src="profile/header.svg" width="100%" alt="Alex Soares — Analista de Tecnologia da Informação | Suporte Técnico | Automação | Transformação Digital |" />
 
 <br/>
 
